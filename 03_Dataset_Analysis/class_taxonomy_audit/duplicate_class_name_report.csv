@@ -1,0 +1,5 @@
+class_name,class_ids,object_counts
+Globe_valve_NO,"[3, 5]","{3: 5906, 5: 6088}"
+Instrument_Field,"[26, 27]","{26: 5258, 27: 5518}"
+Instrument_Panel,"[28, 31]","{28: 5555, 31: 5487}"
+box,"[30, 32]","{30: 5244, 32: 5374}"

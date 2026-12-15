@@ -1,0 +1,34 @@
+class_id,paper_symbol,original_class_name,working_category,instance_count,object_count,images_containing_class,median_width,median_height,paper_group,taxonomy_review,final_decision
+0,Reserved,Not_used,Reserved,0,0,0,0.0,0.0,Reserved,Original class retained,Retain original class ID
+1,Symbol 1,Gate_Valve,Valve,5571,5571,4864,62.0,63.0,Complex Symbol,Original class retained,Retain original class ID
+2,Symbol 2,Ball_Valve,Valve,6076,6076,5245,63.0,62.0,Complex Symbol,Original class retained,Retain original class ID
+3,Symbol 3,Globe_valve_NO,Valve,5906,5906,5138,63.0,62.0,Complex Symbol,Separate class - visual review completed,Retain original class ID
+4,Symbol 4,Gate_valve_NO,Valve,5865,5865,5072,62.0,63.0,Complex Symbol,Original class retained,Retain original class ID
+5,Symbol 5,Globe_valve_NO,Valve,6088,6088,5178,63.0,62.0,Complex Symbol,Separate class - visual review completed,Retain original class ID
+6,Symbol 6,Butterfly_valve,Valve,6146,6146,5295,62.0,62.0,Complex Symbol,Original class retained,Retain original class ID
+7,Symbol 7,Plug valve,Valve,5589,5589,4951,76.0,76.0,Complex Symbol,Original class retained,Retain original class ID
+8,Symbol 8,Check_valve,Valve,5725,5725,4928,63.0,63.0,Complex Symbol,Original class retained,Retain original class ID
+9,Symbol 9,Diaphragm_valve,Valve,6022,6022,5084,71.0,73.0,Complex Symbol,Original class retained,Retain original class ID
+10,Symbol 10,Needle_valve,Valve,5613,5613,4904,85.0,85.0,Complex Symbol,Original class retained,Retain original class ID
+11,Symbol 11,Half_Filled_Gate_Valve,Valve,5908,5908,5087,62.0,62.0,Complex Symbol,Original class retained,Retain original class ID
+12,Symbol 12,Gate_Valve_NC,Valve,6134,6134,5292,62.0,63.0,Complex Symbol,Original class retained,Retain original class ID
+13,Symbol 13,Globle_valve_NC,Valve,5990,5990,5207,62.0,62.0,Complex Symbol,Original class retained,Retain original class ID
+14,Symbol 14,Control_Valve,Valve,5564,5564,4883,109.0,107.5,Complex Symbol,Original class retained,Retain original class ID
+15,Symbol 15,Rotary_Valve,Valve,5906,5906,5143,58.0,58.0,Complex Symbol,Original class retained,Retain original class ID
+16,Symbol 16,Ball_valve_NC,Valve,6250,6250,5414,58.0,57.0,Complex Symbol,Original class retained,Retain original class ID
+17,Symbol 17,Paddle_blind,Other_Component,5800,5800,5018,80.0,49.0,Complex Symbol,Original class retained,Retain original class ID
+18,Symbol 18,Spectacle_blind_Closed,Other_Component,5679,5679,4992,102.0,50.0,Complex Symbol,Original class retained,Retain original class ID
+19,Symbol 19,Spectacle_blind_Open,Other_Component,5586,5586,4934,101.0,51.0,Complex Symbol,Original class retained,Retain original class ID
+20,Symbol 20,Reducer,Other_Component,5840,5840,5001,69.0,69.0,Complex Symbol,Original class retained,Retain original class ID
+21,Symbol 21,Flange_or_Nozzle,Other_Component,17719,17719,12848,33.0,42.0,Complex Symbol,Original class retained,Retain original class ID
+22,Symbol 22,Rupture_disk,Other_Component,5735,5735,5042,62.0,59.0,Complex Symbol,Original class retained,Retain original class ID
+23,Symbol 23,Pipe_Insulation_or_Tracing,Other_Component,5388,5388,4738,82.0,97.0,Complex Symbol,Original class retained,Retain original class ID
+24,Symbol 24,Flow_Arrow,Drawing_Symbol,5689,5689,5005,54.0,53.0,Complex Symbol,Original class retained,Retain original class ID
+25,Symbol 25,sight_glass,Other_Component,6046,6046,5219,78.0,78.0,Complex Symbol,Original class retained,Retain original class ID
+26,Symbol 26,Instrument_Field,Instrumentation,5258,5258,4605,122.0,122.0,Basic Shape Symbol,Separate class - semantic definition pending,Retain original class ID
+27,Symbol 27,Instrument_Field,Instrumentation,5518,5518,4826,121.0,121.0,Basic Shape Symbol,Separate class - semantic definition pending,Retain original class ID
+28,Symbol 28,Instrument_Panel,Instrumentation,5555,5555,4879,119.0,119.0,Basic Shape Symbol,Separate class - semantic definition pending,Retain original class ID
+29,Symbol 29,Instrument_Aux_Panel,Instrumentation,5488,5488,4770,122.0,122.0,Basic Shape Symbol,Original class retained,Retain original class ID
+30,Symbol 30,box,Other_Symbol,5244,5244,4609,105.0,104.0,Basic Shape Symbol,Separate class - semantic definition pending,Retain original class ID
+31,Symbol 31,Instrument_Panel,Other_Symbol,5487,5487,4773,124.0,124.0,Basic Shape Symbol,Separate class - semantic definition pending,Retain original class ID
+32,Symbol 32,box,Other_Symbol,5374,5374,4739,124.0,124.0,Basic Shape Symbol,Separate class - semantic definition pending,Retain original class ID

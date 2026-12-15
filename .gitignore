@@ -1,0 +1,27 @@
+
+# Original and extracted datasets
+01_Original_Dataset.zip
+02_Extracted_Dataset/
+04_Prepared_Dataset/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Generated results
+05_Results/*.zip
+05_Results/
+
+# Videos and temporary files
+*.mp4
+*.avi
+*.log
+__pycache__/
+.ipynb_checkpoints/
+
+# Python environments and secrets
+venv/
+.env
+kaggle.json
